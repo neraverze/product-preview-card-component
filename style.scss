@@ -1,0 +1,186 @@
+// getting the color variables up and ready
+$clr-primary-500: hsl(158, 36%, 37%);
+$clr-primary-700: hsl(158, 42%, 18%);
+
+$clr-black: hsl(212, 21%, 14%);
+$clr-grey: hsl(228, 12%, 48%);
+$clr-cream: hsl(30, 38%, 92%);
+$clr-white: hsl(0, 0%, 100%);
+
+// getting the font variables
+$ff-body: "Monteserrat", sans-serif;
+$ff-heading: "Fraunces", serif;
+
+// getting the font weights
+$fw-regular: 500;
+$fw-bold: 700;
+
+// getting the font sizes
+$fs-100: 0.875rem;
+$fs-200: 1rem;
+$fs-250: 1.25rem;
+$fs-300: 1.5rem;
+$fs-400: 2rem;
+$fs-450: 2.5rem;
+$fs-500: 3rem;
+
+$fs-body: $fs-200;
+$fs-heading: $fs-500;
+$fs-sub-heading: $fs-200;
+
+$fs-mobile-body: $fs-200;
+$fs-mobile-heading: 2rem;
+
+// getting the spacing up and ready
+$spacing-50: 0.5rem;
+$spacing-100: 0.875rem;
+$spacing-200: 1rem;
+$spacing-300: 1.25rem;
+$spacing-400: 1.5rem;
+$spacing-500: 2rem;
+$spacing-600: 3rem;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font: inherit;
+    line-height: 1.5;
+}
+
+html,
+body {
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $clr-cream;
+    font-family: $ff-body;
+    font-size: $fs-body;
+    color: $clr-grey;
+    font-weight: $fw-regular;
+}
+
+.container {
+    $max-width: 800px;
+
+    width: min(100% - 2 * $spacing-400, $max-width);
+    background-color: $clr-white;
+    border-radius: $spacing-100;
+    display: flex;
+
+    .product-image {
+        width: 50%;
+        flex-shrink: 1;
+
+        img {
+            width: 100%;
+            height: 100%;
+            border-radius: $spacing-100 0 0 $spacing-100;
+        }
+    }
+
+    .product-info {
+        width: 50%;
+        padding: $spacing-500;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 0;
+
+        .product-category {
+            letter-spacing: $spacing-50;
+            font-size: $fs-sub-heading;
+        }
+
+        .product-name {
+            font-size: $fs-heading;
+            font-family: $ff-heading;
+            font-weight: $fw-bold;
+            line-height: 1;
+            color: $clr-black;
+        }
+
+        .product-description {
+            font-size: $fs-250;
+        }
+
+        .price-section {
+            display: flex;
+            align-items: center;
+            gap: $spacing-200;
+
+            .main-price {
+                font-size: $fs-heading;
+                color: $clr-primary-500;
+                font-weight: $fw-bold;
+                font-family: $ff-heading;
+            }
+
+            .old-price {
+                text-decoration: line-through;
+            }
+        }
+
+        button {
+            width: 100%;
+            padding: $spacing-300;
+            border: 0;
+            border-radius: $spacing-100;
+            background-color: $clr-primary-500;
+            color: $clr-white;
+            font-weight: $fw-bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: $spacing-100;
+        }
+
+        button:hover {
+            background-color: $clr-primary-700;
+        }
+    }
+}
+
+@media (max-width: 50em) {
+    body {
+        font-size: $fs-mobile-body;
+    }
+
+    .container {
+        display: block;
+
+        .product-image {
+            width: 100%;
+
+            img {
+                width: 100%;
+                height: auto;
+                border-radius: $spacing-100 $spacing-100 0 0;
+            }
+        }
+
+        .product-info {
+            width: 100%;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: $spacing-300;
+            padding: $spacing-500;
+
+            .product-name {
+                font-size: $fs-mobile-heading;
+            }
+
+            .product-description {
+                font-size: $fs-mobile-body;
+            }
+
+            .price-section {
+                .main-price {
+                    font-size: $fs-mobile-heading;
+                }
+            }
+        }
+    }
+}
