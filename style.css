@@ -1,124 +1,124 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font: inherit;
-  line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font: inherit;
+    line-height: 1.5;
 }
 
 html,
 body {
-  height: 100dvh;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: hsl(30, 38%, 92%);
-  font-family: "Monteserrat", sans-serif;
-  font-size: 1rem;
-  color: hsl(228, 12%, 48%);
-  font-weight: 500;
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(30, 38%, 92%);
+    font-family: "Monteserrat", sans-serif;
+    font-size: 1rem;
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
 }
 
 .container {
-  width: min(100% - 3rem, 800px);
-  background-color: hsl(0, 0%, 100%);
-  border-radius: 0.875rem;
-  display: flex;
+    width: min(100% - 3rem, 800px);
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 0.875rem;
+    display: flex;
 }
 .container .product-image {
-  width: 50%;
-  flex-shrink: 1;
+    width: 50%;
+    flex-shrink: 1;
 }
 .container .product-image img {
-  width: 100%;
-  height: 100%;
-  border-radius: 0.875rem 0 0 0.875rem;
+    width: 100%;
+    height: 100%;
+    border-radius: 0.875rem 0 0 0.875rem;
 }
 .container .product-info {
-  width: 50%;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 0;
+    width: 50%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0;
 }
 .container .product-info .product-category {
-  letter-spacing: 0.5rem;
-  font-size: 1rem;
+    letter-spacing: 0.5rem;
+    font-size: 1rem;
 }
 .container .product-info .product-name {
-  font-size: 3rem;
-  font-family: "Fraunces", serif;
-  font-weight: 700;
-  line-height: 1;
-  color: hsl(212, 21%, 14%);
+    font-size: 3rem;
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+    line-height: 1;
+    color: hsl(212, 21%, 14%);
 }
 .container .product-info .product-description {
-  font-size: 1.25rem;
+    font-size: 1.25rem;
 }
 .container .product-info .price-section {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 .container .product-info .price-section .main-price {
-  font-size: 3rem;
-  color: hsl(158, 36%, 37%);
-  font-weight: 700;
-  font-family: "Fraunces", serif;
+    font-size: 3rem;
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+    font-family: "Fraunces", serif;
 }
 .container .product-info .price-section .old-price {
-  text-decoration: line-through;
+    text-decoration: line-through;
 }
 .container .product-info button {
-  width: 100%;
-  padding: 1.25rem;
-  border: 0;
-  border-radius: 0.875rem;
-  background-color: hsl(158, 36%, 37%);
-  color: hsl(0, 0%, 100%);
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.875rem;
+    width: 100%;
+    padding: 1.25rem;
+    border: 0;
+    border-radius: 0.875rem;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.875rem;
 }
 .container .product-info button:hover {
-  background-color: hsl(158, 42%, 18%);
+    background-color: hsl(158, 42%, 18%);
 }
 
 @media (max-width: 50em) {
-  body {
-    font-size: 1rem;
-  }
-  .container {
-    display: block;
-  }
-  .container .product-image {
-    width: 100%;
-  }
-  .container .product-image img {
-    width: 100%;
-    height: auto;
-    border-radius: 0.875rem 0.875rem 0 0;
-  }
-  .container .product-info {
-    width: 100%;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 1.25rem;
-    padding: 2rem;
-  }
-  .container .product-info .product-name {
-    font-size: 2rem;
-  }
-  .container .product-info .product-description {
-    font-size: 1rem;
-  }
-  .container .product-info .price-section .main-price {
-    font-size: 2rem;
-  }
+    body {
+        font-size: 1rem;
+    }
+    .container {
+        display: block;
+    }
+    .container .product-image {
+        width: 100%;
+    }
+    .container .product-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 0.875rem 0.875rem 0 0;
+    }
+    .container .product-info {
+        width: 100%;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 1.25rem;
+        padding: 2rem;
+    }
+    .container .product-info .product-name {
+        font-size: 2rem;
+    }
+    .container .product-info .product-description {
+        font-size: 1rem;
+    }
+    .container .product-info .price-section .main-price {
+        font-size: 2rem;
+    }
 }
 
 /*# sourceMappingURL=style.css.map */
